@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CodeCam transforma fotos da lousa em resumos, tópicos e flashcards com inteligência artificial.">
+  <meta name="theme-color" content="#09090d">
+  <title>CodeCam — Da lousa ao aprendizado</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="#inicio" aria-label="CodeCam — página inicial">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/logo-codecam.svg" alt="">
+        </span>
+        <span>CodeCam</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#solucao">A solução</a>
+        <a href="#publico">Público-alvo</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#equipe">Nossa equipe</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="header-cta" href="#solucao">Explorar projeto <span aria-hidden="true">↘</span></a>
+
+      <details class="mobile-menu">
+        <summary aria-label="Abrir menu"><span></span><span></span></summary>
+        <nav aria-label="Navegação mobile">
+          <a href="#solucao">A solução</a>
+          <a href="#publico">Público-alvo</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#equipe">Nossa equipe</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Inteligência que acompanha seu ritmo</p>
+          <h1 id="hero-title">Da lousa ao<br><em>aprendizado.</em></h1>
+          <p class="hero-lead">Uma foto transforma o conteúdo da aula em material de estudo claro, acessível e pronto para revisar.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#como-funciona">Entenda como funciona <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#galeria">Conheça a experiência <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="hero-tags" aria-label="Principais características">
+            <li>OCR inteligente</li>
+            <li>IA generativa</li>
+            <li>Acessibilidade</li>
+          </ul>
+        </div>
+
+        <div class="hero-stage" aria-label="Demonstração visual do aplicativo">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+
+          <figure class="phone phone-main">
+            <img src="assets/screens/capture-hq.png" alt="Tela do CodeCam fotografando uma lousa sobre fotossíntese">
+          </figure>
+          <figure class="phone phone-back">
+            <img src="assets/screens/summary-hq.png" alt="Resumo gerado pelo CodeCam">
+          </figure>
+
+        </div>
+      </div>
+
+      <div class="container proof-strip" aria-label="Diferenciais da solução">
+        <p><strong>01</strong><span>Menos tempo<br>transcrevendo</span></p>
+        <p><strong>02</strong><span>Mais foco<br>aprendendo</span></p>
+        <p><strong>03</strong><span>Conteúdo<br>organizado</span></p>
+        <p class="proof-statement">Seu material de estudo começa<br><em>antes mesmo de a aula terminar.</em></p>
+      </div>
+    </section>
+
+    <section class="problem-section section" id="problema" aria-labelledby="problem-title">
+      <div class="container problem-grid">
+        <div class="section-heading sticky-heading">
+          <p class="eyebrow"><span></span> O problema</p>
+          <h2 id="problem-title">Estudar não deveria começar copiando tudo de novo.</h2>
+        </div>
+
+        <div class="problem-content">
+          <p class="large-copy">Para quem vive uma rotina de estudos em tempo integral, cada minuto importa. Mas fotos perdidas, anotações incompletas e conteúdos espalhados transformam a revisão em mais uma tarefa.</p>
+          <div class="problem-cards">
+            <article class="problem-card accent-card">
+              <span class="card-index">01</span>
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 15h38v34H13z"/><path d="M21 25h22M21 33h17M21 41h12"/></svg>
+              <h3>Informação dispersa</h3>
+              <p>Fotos, cadernos e arquivos sem conexão dificultam encontrar o que realmente importa.</p>
+            </article>
+            <article class="problem-card">
+              <span class="card-index">02</span>
+              <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20"/><path d="M32 20v13l9 6"/></svg>
+              <h3>Tempo desperdiçado</h3>
+              <p>Transcrever a lousa consome o tempo que poderia ser usado para compreender e praticar.</p>
+            </article>
+            <article class="problem-card wide-card">
+              <span class="card-index">03</span>
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 20h44M15 32h34M21 44h22"/></svg>
+              <h3>Revisão sem estratégia</h3>
+              <p>O mesmo conteúdo exige diferentes formas de estudo. Sem organização, revisar se torna passivo e pouco eficiente.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solution-section section" id="solucao" aria-labelledby="solution-title">
+      <div class="container">
+        <div class="solution-title-grid">
+          <p class="eyebrow"><span></span> A solução</p>
+          <h2 id="solution-title">Uma câmera.<br>Novas formas de <em>aprender.</em></h2>
+          <p>O CodeCam conecta a câmera nativa do celular à inteligência artificial para interpretar o conteúdo visual da aula e convertê-lo em materiais úteis, personalizados e acessíveis.</p>
+        </div>
+
+        <div class="solution-showcase">
+          <article class="showcase-copy">
+            <span class="showcase-number">CAPTURA INTELIGENTE</span>
+            <h3>Aponte. Fotografe.<br>O resto ganha contexto.</h3>
+            <p>O aplicativo identifica textos e estruturas presentes na lousa. Antes do processamento, o estudante revisa a imagem para garantir uma leitura de qualidade.</p>
+            <ul class="feature-list">
+              <li><span>✓</span> Integração com a câmera nativa</li>
+              <li><span>✓</span> Reconhecimento óptico de caracteres</li>
+              <li><span>✓</span> Validação da qualidade da imagem</li>
+            </ul>
+          </article>
+
+          <div class="showcase-visual">
+            <figure class="phone showcase-phone">
+              <img src="assets/screens/capture-hq.png" alt="Câmera do CodeCam capturando o conteúdo da lousa">
+            </figure>
+            <div class="focus-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p class="scan-label"><span></span> Analisando conteúdo visual</p>
+            <div class="visual-caption"><strong>FOTOSSÍNTESE</strong><span>Texto detectado</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section section" id="como-funciona" aria-labelledby="process-title">
+      <div class="container">
+        <div class="process-heading">
+          <div>
+            <p class="eyebrow"><span></span> Como funciona</p>
+            <h2 id="process-title">Um fluxo simples.<br><em>Um estudo mais inteligente.</em></h2>
+          </div>
+          <p>Da captura à revisão, cada etapa foi pensada para reduzir esforço operacional e devolver autonomia ao estudante.</p>
+        </div>
+
+        <ol class="process-grid">
+          <li>
+            <span class="step-number">01</span>
+            <div class="step-symbol camera-symbol" aria-hidden="true"></div>
+            <h3>Capture</h3>
+            <p>Fotografe a lousa, uma anotação ou qualquer material relevante da aula.</p>
+          </li>
+          <li>
+            <span class="step-number">02</span>
+            <div class="step-symbol spark-symbol" aria-hidden="true">✦</div>
+            <h3>Interprete</h3>
+            <p>A IA reconhece o conteúdo e entende os principais conceitos presentes na imagem.</p>
+          </li>
+          <li>
+            <span class="step-number">03</span>
+            <div class="step-symbol layers-symbol" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>Transforme</h3>
+            <p>Escolha entre resumo, tópicos ou flashcards de acordo com seu objetivo.</p>
+          </li>
+          <li>
+            <span class="step-number">04</span>
+            <div class="step-symbol folder-symbol" aria-hidden="true"></div>
+            <h3>Organize</h3>
+            <p>Salve em pastas por matéria e encontre tudo rapidamente quando for revisar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="formats-section section" aria-labelledby="formats-title">
+      <div class="container formats-grid">
+        <div class="formats-copy">
+          <p class="eyebrow"><span></span> Conteúdo adaptável</p>
+          <h2 id="formats-title">Uma aula.<br><em>Três jeitos</em><br>de absorver.</h2>
+          <p>Cada conteúdo pode assumir o formato que melhor acompanha o momento do estudante — compreender, consultar ou praticar.</p>
+        </div>
+
+        <div class="format-cards">
+          <article class="format-card format-summary">
+            <header><span>01</span><small>COMPREENDER</small></header>
+            <div class="format-icon" aria-hidden="true">≡</div>
+            <h3>Resumos</h3>
+            <p>Uma visão clara e estruturada dos conceitos essenciais para ganhar contexto rapidamente.</p>
+            <div class="fake-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="format-card format-topics">
+            <header><span>02</span><small>CONSULTAR</small></header>
+            <div class="format-icon" aria-hidden="true">☷</div>
+            <h3>Tópicos</h3>
+            <p>Pontos-chave organizados para uma leitura objetiva antes de provas e atividades.</p>
+            <ul class="fake-topics" aria-hidden="true"><li></li><li></li><li></li></ul>
+          </article>
+          <article class="format-card format-flash">
+            <header><span>03</span><small>PRATICAR</small></header>
+            <div class="format-icon" aria-hidden="true">↻</div>
+            <h3>Flashcards</h3>
+            <p>Perguntas e respostas que tornam a revisão ativa e ajudam na memorização.</p>
+            <div class="mini-flash" aria-hidden="true"><small>PERGUNTA</small><strong>O que você aprendeu?</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience-section section" id="publico" aria-labelledby="audience-title">
+      <div class="container audience-grid">
+        <div class="audience-visual">
+          <span class="giant-word" aria-hidden="true">FULL</span>
+          <div class="student-card">
+            <p>PERSONA PRINCIPAL</p>
+            <h3>Estudante<br><em>fulltime</em></h3>
+            <dl>
+              <div><dt>Rotina</dt><dd>Intensa</dd></div>
+              <div><dt>Objetivo</dt><dd>Aprender melhor</dd></div>
+              <div><dt>Necessidade</dt><dd>Organização</dd></div>
+            </dl>
+          </div>
+          <span class="giant-word word-time" aria-hidden="true">TIME</span>
+        </div>
+        <div class="audience-copy">
+          <p class="eyebrow"><span></span> Público-alvo</p>
+          <h2 id="audience-title">Para quem estuda o dia inteiro e precisa fazer cada hora valer.</h2>
+          <p>O CodeCam foi pensado para estudantes que equilibram aulas, trabalhos, provas e revisões em uma rotina intensa. Pessoas que precisam capturar informações com agilidade sem abrir mão da qualidade do aprendizado.</p>
+          <div class="benefit-grid">
+            <article><strong>+ foco</strong><span>na compreensão</span></article>
+            <article><strong>− atrito</strong><span>na organização</span></article>
+            <article><strong>+ autonomia</strong><span>para revisar</span></article>
+            <article><strong>+ inclusão</strong><span>na experiência</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="accessibility-section section" aria-labelledby="accessibility-title">
+      <div class="container accessibility-grid">
+        <div class="accessibility-copy">
+          <p class="eyebrow light-eyebrow"><span></span> Acessibilidade desde o início</p>
+          <h2 id="accessibility-title">Tecnologia que se adapta às pessoas. <em>Não o contrário.</em></h2>
+          <p>Recursos de personalização ajudam diferentes estudantes a acessar o conteúdo com mais conforto, legibilidade e independência.</p>
+          <ul class="access-tags">
+            <li>Baixa visão</li>
+            <li>Deficiência visual</li>
+            <li>Dislexia</li>
+            <li>Dificuldade motora</li>
+          </ul>
+        </div>
+
+        <div class="accessibility-demo">
+          <figure class="phone access-phone">
+            <img src="assets/screens/accessibility-hq.png" alt="Tela de ajustes de acessibilidade do CodeCam">
+          </figure>
+          <div class="access-panel" aria-hidden="true">
+            <div><span>Contraste</span><strong>ALTO</strong></div>
+            <div><span>Tamanho do texto</span><i class="range"><b></b></i></div>
+            <div><span>Leitura em voz alta</span><i class="toggle"></i></div>
+            <blockquote>“Acessibilidade não é uma camada extra. É parte da experiência.”</blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow"><span></span> Galeria</p>
+            <h2 id="gallery-title">Uma experiência contínua.<br><em>Da captura à revisão.</em></h2>
+          </div>
+          <p>Uma simulação das principais partes do app: da captura da aula à organização e revisão do conteúdo.</p>
+        </div>
+
+        <div class="gallery-carousel" aria-label="Carrossel automático com as principais telas do CodeCam">
+          <div class="carousel-intro" aria-live="polite">
+            <div class="carousel-messages">
+              <div class="carousel-message message-one"><span>INÍCIO</span><p>Uma visão clara para acompanhar sua rotina de estudos.</p></div>
+              <div class="carousel-message message-two"><span>CAPTURA</span><p>Registre o conteúdo da aula em um único gesto.</p></div>
+              <div class="carousel-message message-three"><span>RESUMO</span><p>A inteligência transforma a imagem em compreensão.</p></div>
+              <div class="carousel-message message-four"><span>FLASHCARDS</span><p>Revise de forma ativa e memorize melhor.</p></div>
+              <div class="carousel-message message-five"><span>PASTAS</span><p>Organize cada matéria no lugar certo.</p></div>
+            </div>
+            <div class="carousel-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="carousel-stage">
+            <div class="carousel-halo" aria-hidden="true"></div>
+            <div class="carousel-phone">
+              <figure class="carousel-slide slide-one">
+                <img src="assets/screens/gallery-home-hq.png" alt="Tela inicial do CodeCam">
+                <figcaption><span>01</span><strong>Início</strong><small>Visão rápida da rotina</small></figcaption>
+              </figure>
+              <figure class="carousel-slide slide-two">
+                <img src="assets/screens/gallery-capture-hq.png" alt="Tela de captura da lousa pelo CodeCam">
+                <figcaption><span>02</span><strong>Captura</strong><small>Conteúdo em um clique</small></figcaption>
+              </figure>
+              <figure class="carousel-slide slide-three">
+                <img src="assets/screens/gallery-summary-hq.png" alt="Resumo criado por inteligência artificial">
+                <figcaption><span>03</span><strong>Resumo</strong><small>Compreensão sem ruído</small></figcaption>
+              </figure>
+              <figure class="carousel-slide slide-four">
+                <img src="assets/screens/gallery-flashcards-hq.png" alt="Flashcards de revisão no CodeCam">
+                <figcaption><span>04</span><strong>Flashcards</strong><small>Revisão que envolve</small></figcaption>
+              </figure>
+              <figure class="carousel-slide slide-five">
+                <img src="assets/screens/gallery-folders-hq.png" alt="Pastas de matérias no CodeCam">
+                <figcaption><span>05</span><strong>Pastas</strong><small>Tudo no lugar certo</small></figcaption>
+              </figure>
+            </div>
+            <span class="carousel-orbit orbit-left" aria-hidden="true"></span>
+            <span class="carousel-orbit orbit-right" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section section" id="equipe" aria-labelledby="team-title">
+      <div class="container">
+        <div class="team-heading">
+          <p class="eyebrow"><span></span> Nossa equipe</p>
+          <h2 id="team-title">Ideias diferentes.<br><em>Um propósito em comum.</em></h2>
+          <p>Uma equipe multidisciplinar dedicada a criar uma experiência de estudo mais inteligente, humana e inclusiva.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="member-card">
+            <div class="member-portrait portrait-one">
+              <img class="member-photo" src="assets/team-design.jpeg" alt="Integrante da equipe responsável por Design e Experiência">
+              <span>01</span>
+            </div>
+            <div><p>Design & experiência</p><h3>Gustavo Inoue</h3><small>UX/UI Designer</small></div>
+          </article>
+          <article class="member-card">
+            <div class="member-portrait portrait-two">
+              <img class="member-photo" src="assets/team-tech.jpeg" alt="Integrante da equipe responsável por Tecnologia e Desenvolvimento">
+              <span>02</span>
+            </div>
+            <div><p>Tecnologia</p><h3>Lívia Laur</h3><small>Desenvolvimento</small></div>
+          </article>
+          <article class="member-card">
+            <div class="member-portrait portrait-three">
+              <img class="member-photo" src="assets/team-ai.jpeg" alt="Integrante da equipe responsável por IA e Produto">
+              <span>03</span>
+            </div>
+            <div><p>Inteligência</p><h3>Rafael Dias</h3><small>IA & Produto</small></div>
+          </article>
+          <article class="member-card">
+            <div class="member-portrait portrait-four">
+              <img class="member-photo" src="assets/team-six.jpeg" alt="Integrante da equipe responsável por Pesquisa e Conteúdo">
+              <span>04</span>
+            </div>
+            <div><p>Estratégia</p><h3>Luca Baccari</h3><small>Pesquisa & Conteúdo</small></div>
+          </article>
+          <article class="member-card">
+            <div class="member-portrait portrait-five">
+              <img class="member-photo" src="assets/team-product.jpeg" alt="Integrante da equipe responsável por Gestão e Validação">
+              <span>05</span>
+            </div>
+            <div><p>Produto</p><h3>Lara Beatriz</h3><small>Gestão & Validação</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow light-eyebrow"><span></span> Contato</p>
+          <h2 id="contact-title">Vamos conversar sobre o futuro do estudo?</h2>
+          <p>Conheça mais sobre a pesquisa, o processo e as decisões que deram forma ao CodeCam.</p>
+          <address>
+            <a href="mailto:equipe.codecam@email.com">equipe.codecam@email.com</a>
+            <span>Projeto acadêmico desenvolvido para JOVI</span>
+          </address>
+        </div>
+
+        <form class="contact-form" action="#" method="get">
+          <div class="form-grid">
+            <label>Seu nome<input type="text" name="nome" placeholder="Como podemos te chamar?" required></label>
+            <label>Seu e-mail<input type="email" name="email" placeholder="nome@email.com" required></label>
+          </div>
+          <label>Mensagem<textarea name="mensagem" rows="5" placeholder="Conte um pouco sobre o que gostaria de saber..." required></textarea></label>
+          <button class="button button-light" id="send-message" type="button">Enviar mensagem <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Formulário demonstrativo para apresentação da Challenge.</p>
+        </form>
+        <div class="contact-success" id="contato-enviado" role="status" aria-live="polite">
+          <span class="success-check" aria-hidden="true">✓</span>
+          <strong>Sua mensagem foi enviada!</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/logo-codecam.svg" alt=""></span>
+          <span>CodeCam</span>
+        </a>
+        <p>Capture o conteúdo.<br>Construa conhecimento.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <strong>Explore</strong>
+        <a href="#solucao">A solução</a>
+        <a href="#publico">Público-alvo</a>
+        <a href="#galeria">Galeria</a>
+      </nav>
+      <nav aria-label="Mais informações">
+        <strong>Projeto</strong>
+        <a href="#equipe">Nossa equipe</a>
+        <a href="#contato">Contato</a>
+        <a href="#accessibility-title">Acessibilidade</a>
+      </nav>
+      <nav class="social-links" aria-label="Redes sociais do projeto">
+        <strong>Conecte-se</strong>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.4H1.6V22h3.6V8.4ZM3.4 2A2.1 2.1 0 1 0 3.4 6.2 2.1 2.1 0 0 0 3.4 2ZM22.4 14.2c0-4.1-2.2-6-5.2-6a4.5 4.5 0 0 0-4 2.2V8.4H9.6V22h3.6v-6.7c0-1.8.3-3.5 2.5-3.5 2.1 0 2.1 2 2.1 3.6V22h3.6v-7.8Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="social-dot"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4a9.7 9.7 0 0 0-3.1 18.9c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-4.8 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.8 9.8 0 0 1 5.1 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.7-2.3 4.5-4.5 4.8.3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A9.7 9.7 0 0 0 12 2.4Z"/></svg>
+          </a>
+        </div>
+      </nav>
+      <div class="footer-signature">
+        <span>Challenge 2026</span>
+        <strong>JOVI × CodeCam</strong>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 CodeCam. Projeto acadêmico.</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const formContato = document.querySelector('.contact-form');
+    const botaoEnviar = document.querySelector('#send-message');
+    const avisoEnvio = document.querySelector('#contato-enviado');
+    const menuMobile = document.querySelector('.mobile-menu');
+    const linksMenuMobile = document.querySelectorAll('.mobile-menu a');
+    let tempoAvisoEnvio;
+
+    linksMenuMobile.forEach((link) => {
+      link.addEventListener('click', () => {
+        menuMobile.removeAttribute('open');
+      });
+    });
+
+    botaoEnviar.addEventListener('click', () => {
+      formContato.reset();
+      avisoEnvio.classList.remove('is-visible');
+      void avisoEnvio.offsetWidth;
+      avisoEnvio.classList.add('is-visible');
+      clearTimeout(tempoAvisoEnvio);
+      tempoAvisoEnvio = setTimeout(() => avisoEnvio.classList.remove('is-visible'), 5000);
+    });
+  </script>
+</body>
+</html>
