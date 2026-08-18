@@ -1376,3 +1376,12 @@ main,
   display: none !important;
   border-top: 0 !important;
 }
+
+.hero::before {
+  display: none !important;
+}
+
+.hero .proof-strip {
+  display: grid !important;
+  border-top: 0 !important;
+}
