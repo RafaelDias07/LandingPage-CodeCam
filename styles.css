@@ -1337,3 +1337,42 @@ main,
     align-self: start !important;
   }
 }
+
+@media (max-width: 760px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  main,
+  main > section,
+  .site-footer {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 1021px) {
+  .hero .proof-strip {
+    margin-top: 58px;
+  }
+}
+
+@media (min-width: 1021px) {
+  .hero .proof-strip {
+    border-top: 0;
+  }
+}
+
+.hero::before,
+.hero .proof-strip {
+  display: none !important;
+  border-top: 0 !important;
+}
